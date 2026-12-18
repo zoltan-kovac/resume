@@ -1,0 +1,1 @@
+import{a as s,f as t}from"../chunks/mAU8RG6C.js";import{Q as r,R as i}from"../chunks/CgRTf_UO.js";import{s as e}from"../chunks/B_cktIRO.js";var d=t('<div class="app"><main><!></main></div>');function l(m,n){var a=d(),o=r(a),p=r(o);e(p,()=>n.children),i(o),i(a),s(m,a)}export{l as component};
